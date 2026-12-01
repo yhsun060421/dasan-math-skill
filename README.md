@@ -13,6 +13,21 @@
 - **手机可用**：纯 Markdown、无图片、无外链依赖，适配 Cherry Studio 手机版知识库。
 - **Agent Skill 兼容**：保留 `SKILL.md` + `references/` 结构，可在 Claude Code 等支持 Agent Skills 的工具中直接使用。
 
+## 分课程建库（省 token，推荐手机端）
+
+如果只想学一门课、避免检索时混入其他课程，直接用 `packs/` 下的单文件知识库：
+
+| 课程 | 单文件包 | 专用提示词 |
+|---|---|---|
+| 复分析 | `packs/01-复分析-全量知识库.md` | `packs/prompts/复分析-系统提示词.md` |
+| 量子计算 | `packs/02-量子计算-全量知识库.md` | `packs/prompts/量子计算-系统提示词.md` |
+| AI 数学 | `packs/03-AI数学-全量知识库.md` | `packs/prompts/AI数学-系统提示词.md` |
+| 图论 | `packs/04-图论-全量知识库.md` | `packs/prompts/图论-系统提示词.md` |
+| 数值解 | `packs/05-数值解-全量知识库.md` | `packs/prompts/数值解-系统提示词.md` |
+| 运筹学 | `packs/06-运筹学-全量知识库.md` | `packs/prompts/运筹学-系统提示词.md` |
+
+每门课建一个知识库、一个助手，助手只挂当前课程的知识库，系统提示词用对应文件。完整步骤与省 token 技巧见 [`packs/00-分课程建库使用说明.md`](packs/00-分课程建库使用说明.md)。
+
 ---
 
 ## 六门课程
