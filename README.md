@@ -13,6 +13,10 @@
 - **手机可用**：纯 Markdown、无图片、无外链依赖，适配 Cherry Studio 手机版知识库。
 - **Agent Skill 兼容**：保留 `SKILL.md` + `references/` 结构，可在 Claude Code 等支持 Agent Skills 的工具中直接使用。
 
+## 手机端：通过 Notion MCP 检索知识库
+
+手机版 Cherry Studio 的 Skill 只含回答方法，不含约 4.7 MB 的知识库正文。请连接 Notion MCP，在回答前搜索 Notion 页面「大三上数学课程知识库」。配置步骤与回答规则见 [NOTION_MCP.md](NOTION_MCP.md)。
+
 ## 分课程建库（省 token，推荐手机端）
 
 如果只想学一门课、避免检索时混入其他课程，直接用 `packs/` 下的单文件知识库：
