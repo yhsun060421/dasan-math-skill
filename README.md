@@ -14,16 +14,16 @@
 
 | 层 | 位置 | 作用 | 更新频率 |
 |---|---|---|---|
-| 方法 | GitHub `mobile/SKILL.md`（总 Skill） | 怎么讲、怎么检索、怎么引用、质量门槛 | 很少改 |
+| 方法 | GitHub `skills/dasan-math-notion/SKILL.md`（总 Skill） | 怎么讲、怎么检索、怎么引用、质量门槛 | 很少改 |
 | 内容 | Notion 页面「大三上数学课程知识库（全量）」 | 定义、定理、例题、考点、覆盖范围 | 随课程更新 |
 
-- 手机端只安装 `mobile/` 目录下的总 Skill，**不再安装六门课的分科 Skill**。
+- 手机端只安装 `skills/dasan-math-notion/` 目录下的总 Skill，**不再安装六门课的分科 Skill**。
 - 手机端不再上传 `packs/` 或 `references/` 静态知识库。
 - `skills/`、`packs/`、`references/` 仅作历史归档保留。
 
 ## 手机 Cherry Studio 使用
 
-1. 安装总 Skill：`https://github.com/yhsun060421/dasan-math-skill/tree/main/mobile`
+1. 安装总 Skill：`https://github.com/yhsun060421/dasan-math-skill/tree/main/skills/dasan-math-notion`
 2. 连接 Notion MCP：设置 → 插件/MCP → Notion → 授权工作区与页面。
 3. 在「数学讲解助手」中启用总 Skill 和 Notion MCP 的搜索/读取工具。
 4. 直接提问，例如「复分析：柯西积分公式为什么要求点在闭曲线内部？」。
@@ -48,20 +48,20 @@
 ## 更新流程
 
 - 老师更新课程：直接改 Notion → 手机端下次提问自动生效。
-- 讲解方法要改：只改 `mobile/SKILL.md`，手机端重装这一个 Skill。
+- 讲解方法要改：只改 `skills/dasan-math-notion/SKILL.md`，手机端重装这一个 Skill。
 - 不需要再“导出 ZIP → 上传手机 → 重建知识库”。
 
 ## 仓库结构
 
 ```text
 .
-├── SKILL.md                 # 与 mobile/SKILL.md 同源的总 Skill
-├── mobile/
-│   └── SKILL.md             # 手机端安装的唯一 Skill
-├── NOTION_MCP.md            # 手机 + Notion MCP 配置与排障
-├── references/              # 历史静态知识库（归档，手机不用）
-├── packs/                   # 历史单文件知识库（归档，手机不用）
-├── skills/                  # 历史分科 Skill（归档，手机不用）
+├── SKILL.md                         # 与总 Skill 同源（Claude Code 入口）
+├── skills/
+│   ├── dasan-math-notion/SKILL.md   # 手机端安装的唯一总 Skill
+│   └── （其余分科 Skill 为历史归档，手机不用）
+├── NOTION_MCP.md                    # 手机 + Notion MCP 配置与排障
+├── references/                      # 历史静态知识库（归档，手机不用）
+├── packs/                           # 历史单文件知识库（归档，手机不用）
 └── README.md
 ```
 
