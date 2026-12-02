@@ -7,13 +7,13 @@
 
 - 课程一直在上、笔记一直在更新，静态 ZIP/知识库每次都要重新导入，很麻烦。
 - 现在把“方法”和“内容”分开：
-  - **方法**（怎么讲、怎么检索、怎么引用）放在 GitHub 的 `mobile/SKILL.md`，很少改。
+  - **方法**（怎么讲、怎么检索、怎么引用）放在 GitHub 的 `skills/dasan-math-notion/SKILL.md`，很少改。
   - **内容**（定义、定理、例题、考点）放在 Notion 页面「大三上数学课程知识库（全量）」，随时改。
 - Notion 修改后 **不需要重装 Skill、不需要重新导入知识库**；下次提问会重新检索。
 
 ## 2. 手机端只装一个 Skill
 
-- 安装对象：`https://github.com/yhsun060421/dasan-math-skill/tree/main/mobile`
+- 安装对象：`https://github.com/yhsun060421/dasan-math-skill/tree/main/skills/dasan-math-notion`
 - 该目录下只有一个 `SKILL.md`（总 Skill），约 8 KB。
 - **不要再安装** `skills/` 下的分科 Skill，也**不要上传** `packs/` 或 `references/` 静态知识库。
 - `skills/`、`packs/`、`references/` 仅作为历史归档保留，手机端不使用。
@@ -42,7 +42,7 @@ Notion 设置 → 连接 → Notion MCP 中已显示：
 
 ## 4. 手机 Cherry Studio 配置
 
-1. 安装总 Skill：在 Cherry Studio 的技能安装入口，使用上面的 `mobile/` 目录链接。
+1. 安装总 Skill：在 Cherry Studio 的技能安装入口，使用上面的 `skills/dasan-math-notion/` 目录链接。
 2. 打开 Notion MCP：设置 → 插件/MCP → Notion → 连接/授权。
 3. 授权工作区「Cabbage的工作空间」，并确保页面「大三上数学课程知识库（全量）」可被访问。
 4. 在「数学讲解助手」中启用：
@@ -62,7 +62,7 @@ Notion 设置 → 连接 → Notion MCP 中已显示：
 ## 6. 更新流程
 
 - **老师更新课程内容**：直接改 Notion 页面 → 手机端下次提问自动用新内容。
-- **讲解方法/检索规则要改**：只改 GitHub 的 `mobile/SKILL.md`，手机端重新安装这一个 Skill 即可。
+- **讲解方法/检索规则要改**：只改 GitHub 的 `skills/dasan-math-notion/SKILL.md`，手机端重新安装这一个 Skill 即可。
 - 不需要再“导出 ZIP → 上传手机 → 重建知识库”。
 
 ## 7. 排障
